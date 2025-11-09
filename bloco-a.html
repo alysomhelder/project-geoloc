@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geolocalização - Bloco A</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="menu-login">
+    <button id="theme-toggle">☾</button>
+     <img src="https://unifametro.edu.br/wp-content/uploads/2024/11/UNIFAMETRO-Share.jpg" alt="Logo Unifametro">
+    <h1>Geolocalização - Bloco A</h1>
+    <p class="subtitle">Encontre sua rota dentro do Bloco A</p>
+
+    <div class="filter-step" id="step-entrada">
+      <h3>Escolha seu ponto de entrada</h3>
+      <select id="entradaSelect">
+        <option value="">Selecione a entrada...</option>
+        <option value="entrada-principal">Entrada Principal</option>
+        <option value="entrada-estacionamento">Entrada do Estacionamento</option>
+      </select>
+    </div>
+
+    <div class="filter-step" id="step-sala" style="display: none;">
+      <h3>Escolha a sala do Bloco A</h3>
+      <select id="salaSelect">
+        <option value="">Selecione a sala...</option>
+      </select>
+    </div>
+
+    <div id="video-container" style="margin-top: 20px;"></div>
+
+    <div class="nav-buttons">
+      <a href="index.html"><button>⬅ Voltar ao Início</button></a>
+    </div>
+  </div>
+    
+<footer>
+    © 2025 - Projeto de Extensão | Unifametro
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
